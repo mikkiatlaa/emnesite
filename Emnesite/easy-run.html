@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="layout.css" />
+    <link rel="icon" type="image/x-icon" href="Images/favicon.svg" />
+    <style>
+      @import url("https://fonts.cdnfonts.com/css/gill-sans-nova-cond-ultra-bold");
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="index.html"><img class="header-logo" src="Images/runningman.svg" alt="emnesite logo" id="logo" /></a>
+      </nav>
+      <div class="run-title">
+        <figure>
+          <img src="Images/logo.white.webp" alt="" />
+          <figcaption>
+            <h1>Easy Run</h1>
+          </figcaption>
+        </figure>
+      </div>
+      <div class="buttons">
+        <button type="button" onclick="location.href='long-run.html'"><img src="Images/arrow-left.svg" alt="" /></button>
+        <button type="button" onclick="location.href='hard-run.html'"><img src="Images/arrow-right.svg" alt="" /></button>
+      </div>
+    </header>
+    <div class="track-container">
+      <main>
+        <section class="run-section">
+          <div class="one">
+            <img src="Images/1.svg" alt="1" />
+            <h3>Start slow</h3>
+            <ul>
+              <li>Run at a pace where you can hold a conversation or even nose-breathe.</li>
+              <li>If you're not sure, slow down it should feel relaxed, not like a workout.</li>
+              <li>Walking breaks are totally fine; the goal is consistency.</li>
+            </ul>
+          </div>
+          <div class="two">
+            <img src="Images/2.svg" alt="2" />
+            <h3>Keep it comfy</h3>
+            <ul>
+              <li>Start with 20-30 min (or 2-4 km) a few times a week.</li>
+              <li>Add time or distance slowly (no more than ~10% per week).</li>
+              <li>These runs help you build a base and recover between harder days.</li>
+            </ul>
+          </div>
+          <div class="three">
+            <img src="Images/3.svg" alt="logo" />
+            <h3>Pro-recovery</h3>
+            <ul>
+              <li>Choose scenic or familiar routes you like.</li>
+              <li>Run with music, podcasts, or a friend to keep it fun.</li>
+              <li>Treat it as your “me time” — not a test.</li>
+            </ul>
+          </div>
+        </section>
+        <section class="grid_1">
+          <div class="newsletter">
+            <form action="action">
+              <div class="text-container">
+                <h3>Get a personalised program</h3>
+                <p>Weekly motivation, a tailored program to your goals, updates on events and running clubs</p>
+              </div>
+              <div class="fill-container">
+                <input type="text" placeholder="Email Adress" name="Email" />
+                <input type="text" placeholder="Name" name="Name" />
+                <p>Which runs do you wish to receive tips for?</p>
+                <label for="action">
+                  <select name="action" id="action">
+                    <option value="long-run">Long Run</option>
+                    <option value="easy-run">Easy Run</option>
+                    <option value="hard-run">Hard Run</option>
+                    <option value="all-runs">All Runs</option>
+                  </select>
+                </label>
+                <div>
+                  <button class="signup" type="submit" value="Subscribe">SIGN UP</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </section>
+      </main>
+    </div>
+    <footer>
+      <section class="footer-info">
+        <div>
+          <a href="Index.html"><img class="footer-logo" src="Images/logo.white.webp" alt="emnesite logo" /></a>
+          <p>Our vision is to provide knowledge and motivation to new and amatuer runners.</p>
+        </div>
+        <div>
+          <a href=""><img class="social-media" src="Images/insta.svg" alt="Instagram logo" /></a>
+          <a href=""><img class="social-media" src="Images/facebook.svg" alt="Facebook logo" /></a>
+        </div>
+        <div>
+          <p>© 2025 Emnesite</p>
+        </div>
+      </section>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,19 @@
+<svg width="208" height="74" viewBox="0 0 208 74" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g style="mix-blend-mode:color-burn">
+<path d="M74.8849 37.824H79.7809V40H71.6209V29.168H79.6529V31.344H74.8849V33.328H79.4289V35.504H74.8849V37.824ZM80.4283 29.168H83.8203L86.3003 35.424L88.8443 29.168H92.2523L87.3723 40.144H85.2123L80.4283 29.168ZM96.6824 37.824H101.578V40H93.4184V29.168H101.45V31.344H96.6824V33.328H101.226V35.504H96.6824V37.824ZM103.458 29.168H106.354L111.954 35.168V29.168H115.218V40H112.306L106.69 33.968V40H103.458V29.168ZM116.525 29.168H127.725V31.808H123.757V40H120.493V31.808H116.525V29.168ZM136.406 29.936V32.48C135.782 32.048 134.566 31.248 133.174 31.248C132.278 31.248 132.022 31.68 132.022 32.064C132.022 32.512 132.358 32.752 133.27 33.184C135.43 34.208 136.87 34.96 136.87 36.848C136.87 38.912 135.158 40.144 132.774 40.144C132.47 40.144 130.95 40.144 128.966 39.28V36.624C129.574 37.008 130.838 37.808 132.278 37.808C133.574 37.808 133.606 37.12 133.606 37.008C133.606 36.368 132.838 36.016 131.958 35.648C130.438 35.008 128.87 34.096 128.87 32.16C128.87 30.48 130.102 29.024 132.774 29.024C134.806 29.024 136.182 29.792 136.406 29.936Z" fill="#5C5655"/>
+</g>
+<g style="mix-blend-mode:color-burn" filter="url(#filter0_g_61_18)">
+<rect x="8" y="8" width="192" height="58" rx="12" stroke="#5C5655" stroke-width="8"/>
+</g>
+<defs>
+<filter id="filter0_g_61_18" x="0" y="0" width="208" height="74" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feTurbulence type="fractalNoise" baseFrequency="2 2" numOctaves="3" seed="9790" />
+<feDisplacementMap in="shape" scale="8" xChannelSelector="R" yChannelSelector="G" result="displacedImage" width="100%" height="100%" />
+<feMerge result="effect1_texture_61_18">
+<feMergeNode in="displacedImage"/>
+</feMerge>
+</filter>
+</defs>
+</svg>

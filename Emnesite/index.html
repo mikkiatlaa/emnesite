@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>emnesite</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="layout.css" />
+    <link href="https://fonts.cdnfonts.com/css/gill-sans-nova-cond-ultra-bold" rel="stylesheet" />
+    <link rel="icon" type="image/x-icon" href="Images/favicon.svg" />
+    <style>
+      @import url("https://fonts.cdnfonts.com/css/gill-sans-nova-cond-ultra-bold");
+    </style>
+  </head>
+  <body>
+    <header class="index-header">
+      <nav>
+        <a href="index.html"><img class="header-logo" src="Images/runningman.svg" alt="emnesite logo" id="logo" /></a>
+      </nav>
+      <div class="run-title">
+        <figure>
+          <h1 class="brand-name">Club Di Corza</h1>
+          <button type="button" onclick="location.href='events.html'"><img src="Images/events-knap.svg" alt="" /></button>
+        </figure>
+      </div>
+      <div class="buttons">
+        <button type="button" onclick="location.href='events.html'"><img src="Images/arrow-left.svg" alt="" /></button>
+        <button type="button" onclick="location.href='long-run.html'"><img src="Images/arrow-right.svg" alt="" /></button>
+      </div>
+    </header>
+    <div class="track-container">
+      <main>
+        <div class="flex-container">
+          <div></div>
+          <h2 class="training-plan">Training Plan</h2>
+          <div></div>
+        </div>
+        <section class="run-section">
+          <figure class="one">
+            <a href="long-run.html"><img src="Images/runningman.svg" alt="logo" /></a>
+            <figcaption>
+              <h2>Long Run</h2>
+            </figcaption>
+          </figure>
+          <figure class="two">
+            <a href="easy-run.html"><img src="Images/runningman.svg" alt="logo" /></a>
+            <figcaption>
+              <h2>Easy Run</h2>
+            </figcaption>
+          </figure>
+          <figure class="three">
+            <a href="hard-run.html"><img src="Images/runningman.svg" alt="logo" /></a>
+            <figcaption>
+              <h2>Hard Run</h2>
+            </figcaption>
+          </figure>
+        </section>
+        <section class="grid_1-1-1">
+          <div class="one">
+            <h2>clubs</h2>
+          </div>
+          <div class="two">
+            <h2>info</h2>
+          </div>
+          <div class="three">
+            <h2>location</h2>
+          </div>
+          <div class="seven">
+            <ul class="list">
+              <li>
+                <button
+                  class="club-btn"
+                  data-description="Rookie Runners is a friendly and inclusive running club welcoming runners of all skill levels to join weekly runs and social events.
+                  Mondays-17:00 Wednedays-18:00"
+                  data-map="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2250.255590234785!2d12.551781277302922!3d55.667155473052695!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4652535e9388fdf1%3A0xf6950b62fe13bf89!2sDarcy&#39;s%20%26%20Friends!5e0!3m2!1sen!2sdk!4v1760452852933!5m2!1sen!2sdk"
+                >
+                  <img src="Images/rookierunners.svg" alt="Rookie Runners" />
+                </button>
+              </li>
+
+              <li>
+                <button
+                  class="club-btn"
+                  data-description="MKRUNNING is a vibrant running club that offers diverse training sessions and community events for all runners. 
+                  Mondays-6:30 
+                  Wednesdays-17:30 Saturdays-9:00"
+                  data-map="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2250.3256229169674!2d12.547821777302772!3d55.66593757305218!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4652537669c6c801%3A0x47b71129285c515c!2sMad%20%26%20Kaffe!5e0!3m2!1sen!2sdk!4v1760539196744!5m2!1sen!2sdk "
+                >
+                  <img src="Images/mkrunning.svg" alt="MKRUNNING" />
+                </button>
+              </li>
+
+              <li>
+                <button
+                  class="club-btn"
+                  data-description="Nbro Running Club is dedicated to promoting fitness and camaraderie among runners of all levels with weekly runs and social gatherings.
+                  Wednesdays-18:00"
+                  data-map="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1401.8297926636214!2d12.557848015181575!3d55.68245565051917!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46525308f2a1212f%3A0x67eb32c0bb3bbd6d!2sLake%20Pavilion!5e0!3m2!1sen!2sdk!4v1760539876741!5m2!1sen!2sdk"
+                >
+                  <img src="Images/nbro.svg" alt="Nbro Running Club" />
+                </button>
+              </li>
+
+              <li>
+                <button
+                  class="club-btn"
+                  data-description="Lagkagen Running Club encourages runners of all abilities to achieve their fitness goals through regular group runs and training plans.
+                  Sundays-9:00"
+                  data-map="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2250.3094244634935!2d12.511985877302793!3d55.66621927305231!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46525392b128e40b%3A0x18e93561c145033a!2sLagkagehuset!5e0!3m2!1sen!2sdk!4v1760541202069!5m2!1sen!2sdk"
+                >
+                  <img src="Images/lagkagen.svg" alt="Lagkagen Running Club" />
+                </button>
+              </li>
+
+              <li>
+                <button
+                  class="club-btn"
+                  data-description="Bareen Running Club is a welcoming community offering regular group runs, training sessions, and social events for runners of all levels.
+                  Wednesdays-7:00"
+                  data-map="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d36004.957163369865!2d12.47336155000352!3d55.666212347327516!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4652531a5cb6d6bb%3A0x31a29b2c2c7a26d9!2sbareen!5e0!3m2!1sen!2sdk!4v1760541535758!5m2!1sen!2sdk"
+                >
+                  <img src="Images/bareen.svg" alt="Bareen Running Club" />
+                </button>
+              </li>
+
+              <li>
+                <button
+                  class="club-btn"
+                  data-description="Sparta Running Club is an inclusive community providing group runs, training programs, and social events for runners of all abilities.
+                  Sun, Mon, Tue, Wed, Thu: Time can vary"
+                  data-map="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2248.0916322594244!2d12.572389877304827!3d55.70477897306649!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x465252f750c5e9a1%3A0xf72c038c60e8c52d!2sSparta%20Atletik%20%26%20L%C3%B8b!5e0!3m2!1sen!2sdk!4v1760541878252!5m2!1sen!2sdk"
+                >
+                  <img src="Images/sparta.svg" alt="Sparta Running Club" />
+                </button>
+              </li>
+            </ul>
+          </div>
+          <div class="eight" id="infoBox">
+            <h2>club info</h2>
+            <p id="clubDescription">Select a club to see info here.</p>
+          </div>
+          <div class="nine">
+            <iframe id="mapFrame" src="https://www.google.com/maps/embed?pb=" width="400" height="300" style="border: 0" allowfullscreen="" loading="eager" referrerpolicy="no-referrer-when-downgrade"> </iframe>
+          </div>
+        </section>
+      </main>
+    </div>
+    <footer class="flex-container">
+      <section>
+        <div>
+          <a href="Index.html"><img class="footer-logo" src="Images/logo.white.webp" alt="emnesite logo" /></a>
+          <p>Our vision is to provide knowledge and motivation to new and amatuer runners.</p>
+        </div>
+        <div>
+          <a href=""><img class="social-media" src="Images/insta.svg" alt="Instagram logo" /></a>
+          <a href=""><img class="social-media" src="Images/facebook.svg" alt="Facebook logo" /></a>
+        </div>
+        <div>
+          <p>© 2025 Emnesite</p>
+        </div>
+      </section>
+    </footer>
+    <script src="menu.js"></script>
+  </body>
+</html>

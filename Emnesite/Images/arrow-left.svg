@@ -1,0 +1,19 @@
+<svg width="144" height="53" viewBox="0 0 144 53" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g style="mix-blend-mode:color-burn">
+<path d="M63.232 17.44C62.8053 18.5493 62.336 19.5733 61.824 20.512C61.312 21.4933 60.736 22.4107 60.096 23.264L94.4 23.264V28.512L60.096 28.512C60.6933 29.3653 61.248 30.2613 61.76 31.2C62.272 32.1813 62.7413 33.2267 63.168 34.336L58.304 34.336C55.6587 31.2213 52.7573 28.8533 49.6 27.232V24.48C52.7573 22.944 55.6587 20.5973 58.304 17.44H63.232Z" fill="#5C5655"/>
+</g>
+<g style="mix-blend-mode:color-burn" filter="url(#filter0_g_143_465)">
+<rect x="6" y="6" width="132" height="41" rx="14" stroke="#5C5655" stroke-width="4"/>
+</g>
+<defs>
+<filter id="filter0_g_143_465" x="0" y="0" width="144" height="53" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feTurbulence type="fractalNoise" baseFrequency="2 2" numOctaves="3" seed="9790" />
+<feDisplacementMap in="shape" scale="8" xChannelSelector="R" yChannelSelector="G" result="displacedImage" width="100%" height="100%" />
+<feMerge result="effect1_texture_143_465">
+<feMergeNode in="displacedImage"/>
+</feMerge>
+</filter>
+</defs>
+</svg>
